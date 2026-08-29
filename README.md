@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi there, I'm Rodrigo Pereira 👋
 
-<!--
-**rodrigomfpereira/rodrigomfpereira** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Computer Engineering Student @ ESTGOH** | | Looking for a Software Engineering / Fullstack Internship
+📍 Portugal
+---
+### Tech Stack & Tools
+- **Languages:** C, Java, Python, PHP, JavaScript, SQL
+- **Frameworks & Libs:** Laravel, Svelte, Flask, pandas, NumPy, Matplotlib, OpenCV, scikit-image, Pygame
+- **VCS & Tools:** Git, Linux, VS Code, Eclipse, pgAdmin, Vercel, JUnit, Selenium, Postman
+---
+### Connect with me
+- **LinkedIn:** [linkedin.com/in/rodrigo](https://linkedin.com/in/rodrigo-pereira-4a866a242/)
+- **Email:** rodrigomfpereira@gmail.com
